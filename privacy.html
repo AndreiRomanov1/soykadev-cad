@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SoykaDev CAD</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="SoykaDev CAD Logo" />
+        <div>
+          <div class="brand-title">SoykaDev CAD</div>
+          <div class="brand-sub" data-i18n="brand_sub">Text &amp; Photo → 3D CAD → Slicer → Print</div>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="privacy.html" class="active" data-i18n="nav_privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav_terms">Terms</a>
+        <a href="delete-data.html" data-i18n="nav_delete">Delete Data</a>
+        <a href="support.html" data-i18n="nav_support">Support</a>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">EN · English</option>
+          <option value="ru">RU · Русский</option>
+          <option value="zh">ZH · 中文</option>
+          <option value="es">ES · Español</option>
+          <option value="de">DE · Deutsch</option>
+          <option value="fr">FR · Français</option>
+          <option value="ja">JA · 日本語</option>
+          <option value="pt">PT · Português</option>
+        </select>
+      </nav>
+    </header>
+
+    <div class="page-head">
+      <h1 data-i18n="priv_h">Privacy Policy</h1>
+      <p data-i18n="priv_sub">SoykaDev CAD · Effective 2026 · Contact: support@soyka.dev</p>
+    </div>
+    <div class="card"><h2 data-i18n="priv_1_t">1. Overview (Local-First Design)</h2><p data-i18n="priv_1_d">SoykaDev CAD is built on a local-first architecture. We do not operate centralized user accounts, do not collect or sell personal data, and do not include advertising SDKs or third-party analytics trackers.</p></div>
+    <div class="card"><h2 data-i18n="priv_2_t">2. Data Stored Locally on Your Device</h2><p data-i18n="priv_2_d">All 3D projects (.sc), previews, chat history, and exported STEP/3MF/STL/OBJ/GLB/G-code/.sl1s files stay strictly in private storage on your Android device. AI API keys and printer tokens are encrypted locally via hardware-backed Android Keystore (AES-256-GCM) and are never sent to SoykaDev servers.</p></div>
+    <div class="card"><h2 data-i18n="priv_3_t">3. User-Initiated AI Requests (BYOK)</h2><p data-i18n="priv_3_d">AI features are optional and work via Bring Your Own Key (BYOK). Only when you explicitly send a prompt or attach a photo does the App send your message, image, and technical 3D summary directly over HTTPS to your chosen AI provider (OpenRouter, OpenAI, Anthropic, Google Gemini, OpenCode, or custom gateway). Core CAD, import, slicing, and Wi-Fi printing work 100% offline without AI.</p></div>
+    <div class="card"><h2 data-i18n="priv_4_t">4. Local Wi-Fi Network &amp; Printer Webcams</h2><p data-i18n="priv_4_d">Connections to 3D printers (Fluidd, Klipper, OctoPrint, PrusaLink, Elegoo SDCP) and webcams (MJPEG/RTSP/HLS) happen strictly inside your local Wi-Fi network. ACCESS_NETWORK_STATE is used solely to detect Wi-Fi availability. We never collect or relay printer telemetry or video.</p></div>
+    <div class="card"><h2 data-i18n="priv_5_t">5. Children's Privacy &amp; Data Deletion</h2><p data-i18n="priv_5_d">SoykaDev CAD is an engineering utility intended for users aged 13+. You can permanently wipe all local projects, chats, printer configs, and encrypted keys anytime in Settings → Legal &amp; Privacy → About &amp; Data → Delete All Data, or by uninstalling the App.</p></div>
+    <footer>
+      <span data-i18n="footer_copy">© 2026 SoykaDev. All rights reserved.</span>
+      <span><a href="privacy.html" data-i18n="nav_privacy">Privacy</a> · <a href="terms.html" data-i18n="nav_terms">Terms</a> · <a href="mailto:support@soyka.dev">support@soyka.dev</a></span>
+    </footer>
+  </div>
+  <script src="i18n.js"></script>
+</body>
+</html>
